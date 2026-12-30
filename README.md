@@ -3,7 +3,12 @@ This repository contains docker and a makefile to help automating converting cho
 
 Chordpro is available at: https://chordpro.org/
 
-To use these build files for your own songs, copy `Makefile`, `Dockerfile` and `compose.yaml` into a folder alongside your `*.chordpro.txt` files, then run `make`. ChordPro runs inside Docker, so you need Docker installed but not ChordPro itself. Any change to a song, list or layout file rebuilds the PDFs that depend on it.
+To use these build files for your own songs, copy `Makefile`, `Dockerfile` and `compose.yaml` into a folder alongside your `*.chordpro;*.cho;*.chordpro.txt` files, then run `make`. ChordPro runs inside Docker, so you need Docker installed but not ChordPro itself. Any change to a song, list or layout file rebuilds the PDFs that depend on it.
+
+The makefiles support source files with these suffixes:
+* *.chordpro
+* *.cho
+* *.chordpro.txt (added mostly so google drive can preview the txt files)
 
 Every song builds its own PDF: `My-Song.chordpro.txt` becomes `My-Song.pdf`. Two layout files style it, `base-layout.json` and then `layout.json`. When both files set the same option, the later file wins.
 
