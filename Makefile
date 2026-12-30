@@ -21,7 +21,12 @@ allpdfs: $(patsubst %.chordpro.txt,%.pdf,$(song_sources))
 		$(if $(wildcard $(call songbook_name,$@)-title-page.chordpro.txt),,--title "Songbook") \
 		--toc
 
-%.pdf: %.chordpro.txt base-layout.json layout.json
+define render_song
 	@printf 'Rendering %s -> %s\n' "$<" "$@"
 	@docker compose --progress quiet run --rm -T chordpro "$<" \
 		--config base-layout.json --config layout.json --output "$@"
+endef
+
+%.pdf: %.chordpro.txt base-layout.json layout.json ; $(render_song)
+%.pdf: %.chordpro     base-layout.json layout.json ; $(render_song)
+%.pdf: %.cho          base-layout.json layout.json ; $(render_song)
