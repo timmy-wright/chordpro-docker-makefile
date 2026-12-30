@@ -1,11 +1,17 @@
-{title: Square Brackets}
-{subtitle: A song about ChordPro}
-{key: G}
+{title: Songs in a Row}
+{subtitle: A tune about ChordPro songbooks}
+{key: D}
+
+{start_of_verse}
+[D]The opener goes [G]first tonight,
+[D]The slow one follows [A]next.
+[Bm]I write the order [G]in a list,
+[A]A little file of [D]text.
+{end_of_verse}
 
 {start_of_chorus}
-[G]Put the chords in [C]brackets, let the [D]words run free,
-[Em]Every change sits [C]right where the [D]beat should be,
-[G]One little text file, [C]plain as a [Em]song,
-[C]Give it to the [D]printer and [G]sing along,
-[C]Sing it in [D]ChordPro, [G]all night long.
+[D]ChordPro puts the [G]songs in a row,
+[D]Print a book and we're [A]ready to go.
+[Bm]Find the page when the [G]count-in starts,
+[A]Same set list on [D]everyone's stand.
 {end_of_chorus}

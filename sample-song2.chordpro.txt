@@ -1,11 +1,17 @@
-{title: Square Brackets}
-{subtitle: A song about ChordPro}
-{key: G}
+{title: One Key Higher}
+{subtitle: A ChordPro transposition tune}
+{key: C}
+
+{start_of_verse}
+[C]We tried the tune at [Am]soundcheck,
+[F]The low notes wouldn't [G]ring.
+[C]I asked for one key [Am]higher,
+[F]So everyone could [G]sing.
+{end_of_verse}
 
 {start_of_chorus}
-[G]Put the chords in [C]brackets, let the [D]words run free,
-[Em]Every change sits [C]right where the [D]beat should be,
-[G]One little text file, [C]plain as a [Em]song,
-[C]Give it to the [D]printer and [G]sing along,
-[C]Sing it in [D]ChordPro, [G]all night long.
+[F]Let ChordPro move the [G]changes,
+[Em]Leave every word a[Am]lone.
+[Dm]The melody climbs [G]with us,
+[G]And finds a brighter [C]home.
 {end_of_chorus}
