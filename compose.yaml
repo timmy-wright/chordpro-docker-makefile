@@ -1,0 +1,7 @@
+services:
+  chordpro:
+    build: .
+    image: lesson-plans-chordpro-nwota:local
+    user: "${LOCAL_UID:-501}:${LOCAL_GID:-20}"
+    volumes:
+      - .:/songs
