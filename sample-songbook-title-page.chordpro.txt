@@ -1,0 +1,6 @@
+{new_song forceifempty="1"}
+{title: Sample Songbook}
+{subtitle: Three ChordPro examples}
+
+{new_song forceifempty="1"}
+{title: Table of Contents}

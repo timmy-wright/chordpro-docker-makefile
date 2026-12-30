@@ -1,0 +1,16 @@
+{
+  "pdf": {
+    "songbook": {
+      "dual-pages": false
+    }
+  },
+  "contents": [
+    {
+      "fields": ["songindex"],
+      "label": "Table of Contents",
+      "line": "%{songindex}. %{title}",
+      "pageno": "%{page}",
+      "template": "sample-songbook-title-page.chordpro.txt"
+    }
+  ]
+}
