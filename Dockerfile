@@ -11,7 +11,7 @@ RUN apt-get update \
         liblwp-protocol-https-perl \
         pkg-config \
     && cpanm --mirror https://cpan.metacpan.org --mirror-only \
-        https://github.com/ChordPro/chordpro/releases/download/R6.110.0/App-Music-ChordPro-6.110.0.tar.gz \
+        https://github.com/ChordPro/chordpro/releases/download/R6.111.1/App-Music-ChordPro-6.111.1.tar.gz \
     && rm -rf /var/lib/apt/lists /root/.cpanm
 
 ENV HOME=/tmp
